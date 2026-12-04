@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>��ζʳ��Ľ���ʳ��</title>
+    <title>美味食物的健康食用</title>
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
@@ -37,7 +37,7 @@
             box-shadow: 0 10px 40px rgba(0,0,0,0.08);
             text-align: center;
         }
-        /* Loading��ת���� */
+        /* Loading旋转动画 */
         .loader {
             width: 56px;
             height: 56px;
@@ -88,15 +88,15 @@
 </head>
 <body>
     <div class="article">
-        <h1>��ζʳ��Ľ���ʳ��</h1>
-        <p>�ȱ��ŷ������������ֱ���ƿ��0���ӡ���ե��֭���ǰ�������ά���������ɣ��Ǳ�������������ζ���̡����ǿ����������޺����������Ź⻷��������������ع��Ӫ��ѧ���࣬˺����������߲�������Ϊ���������������̼Ҿ�����Ƶ��������塣</p>
-        <p>��˵��ե��֭�������˾��ú�һ�����ڳԺü���ˮ����ά����������������ͯҽԺ˳�帾��ҽԺ�ٴ�Ӫ��������ҽʦ������ֱ�Ӵ��ƻ���ե֭��һ�̣�ˮ��������ʳ��ά�������ӵ���û����㡰�Ǽܡ���ʣ�µľ���һ�����ռ������ˮ����һ��������ᱥ����һ����֭�������ĸ����ӵ��ǣ�Ѫ��˲�����������תͷ�ͰѶ����������֬������ȵ��ǹ�֭�������Ƕ��</p>
-        <p>�ٿ��������ɡ���װ��ӡ�š�ȫ�󡱡�����ά�������ϱ���һλȴ��С��ۣ�ȫ����ٵÿ�����Ϊ���ڸǴ����ĴֲڿڸУ����Ҵ������Ǽ�ֲ���͡������������֬������ͨ���ɻ��ߡ���Щ�����ý���ɫ��Ⱦ�ɺ�ɫ����һ����ȫ�󡱺�Ϸ����Ϊ��������򵥣����������һ�����ͻ���</p>
-        <p>��ζ���̸��ݡ�����ζ�����־������塣һС��100�˵ķ�ζ���̣�������10��15�ˣ��ӽ���޿��֡�����Ϊ�ڳԽ����Ӳͣ�ʵ���ڳ�Һ̬��Ʒ��������Щ���������������������䡢θ�����ؿ��飬�������ȫƾ�����������̼��ʣ������ȿ������ϱ�����û�С���ɰ�ǡ����ھ���ǰ�档</p>
-        <p>���ߴ�Ƭ�������ƭ�֡����ִ������ߡ�������������Ƭ��ס������ǣ�����������������յ�����ը���������С����¡�������������ը��һ����Ƭ֬�������ߴ�30%��40%������Ƭ�������¡�ά��������ը�д�����������������ֻ���͡��κ���ˮ�߲˵ĹǼܡ���������߲˵ġ����塱�����������Ƭ�����֬����</p>
-        <p>������˵��һ���ʵ��������������ʳ������ڸв���ô���£������ڲ���ô�������ϱ�����ô���ӡ���Щ���㡰һ�ھ��ޡ��ġ�����ʳƷ������Ҫ���������ۡ�</p>
-        <p>���ԣ��´ι䳬�У�������Ĺ���ǣ���ߡ��������棬�����ϱ�����һλ��ȫ��ۻ���С��ۣ���û�а�ɰ�ǣ���û��ֲ���ͣ����ϱ�Խ��Խ�ã����ϲ�ȫ�Ļ�ѧ����Խ��Խ�á�</p>
-        <p>ˮ��ֱ�ӿУ�������ԭζ�Լ���ˮ���裬��Դ�ľͿлƹϺ��ܲ�����������£��������ڰ�װ���ı�������㷭�����ϱ������������</p>
+        <h1>美味食物的健康食用</h1>
+        <p>先别急着反驳。看看你手边那瓶“0添加”鲜榨果汁，那包“高纤维”粗粮饼干，那杯“益生菌”风味酸奶。它们看起来人畜无害，甚至带着光环。但央广网最新曝光的营养学真相，撕开了这层遮羞布：你以为的养生，不过是商家精心设计的糖油陷阱。</p>
+        <p>先说鲜榨果汁。多少人觉得喝一杯等于吃好几个水果，维生素拉满。北京儿童医院顺义妇儿医院临床营养科主任医师李永进直接戳破幻象：榨汁那一刻，水果最宝贵的膳食纤维被当渣扔掉。没了这层“骨架”，剩下的就是一杯吸收极快的糖水。吃一个橙子你会饱，喝一杯橙汁用了三四个橙子的糖，血糖瞬间飙升，身体转头就把多余能量存成脂肪。你喝的是果汁，长的是肚腩。</p>
+        <p>再看粗粮饼干。包装上印着“全麦”“高纤维”，配料表第一位却是小麦粉，全麦粉少得可怜。为了掩盖粗粮的粗糙口感，厂家大量加糖加植物油。结果？热量和脂肪比普通饼干还高。有些甚至用焦糖色素染成褐色，演一出“全麦”好戏。你为健康溢价买单，买回来的是一包糖油混合物。</p>
+        <p>风味酸奶更狠。“风味”二字就是陷阱。一小杯100克的风味酸奶，含糖量10到15克，接近半罐可乐。你以为在吃健康加餐，实际在吃液态甜品。至于那些益生菌，经过生产、运输、胃酸三重考验，活菌数量全凭运气。喝酸奶减肥？不如先看看配料表里有没有“白砂糖”排在菌种前面。</p>
+        <p>果蔬脆片堪称最大骗局。名字带“果蔬”，听起来比薯片清白。真相是：市面绝大多数采用真空低温油炸，名字里有“低温”，本质仍是油炸。一袋脆片脂肪含量高达30%到40%，和薯片不相上下。维生素在油炸中大量阵亡，留下来的只有油、盐和脱水蔬菜的骨架。你嚼的是蔬菜的“遗体”，摄入的是薯片级别的脂肪。</p>
+        <p>李永进说了一句大实话：真正健康的食物，往往口感不那么极致，保质期不那么长，配料表不那么复杂。那些让你“一口惊艳”的“健康食品”，才要多留个心眼。</p>
+        <p>所以，下次逛超市，别被正面的广告词牵着走。翻到背面，看配料表。第一位是全麦粉还是小麦粉？有没有白砂糖？有没有植物油？配料表越短越好，你认不全的化学名词越少越好。</p>
+        <p>水果直接啃，酸奶买原味自己切水果拌，想吃脆的就啃黄瓜胡萝卜。健康这件事，从来不在包装袋的标语里，在你翻看配料表的那三秒钟里。</p>
         <div style="position:fixed;left:50%;top:50%;transform: translate(-50%, -50%);font-size:16px;background:rgba(255, 255, 255, 0.9);color:#fff;display:block;width:300px;height:200px;text-align:center;line-height:50px;text-decoration:none;border-radius:5px;display:flex;align-items: center;justify-content: center;" id="imageBox"><img src="./img1.jpg" style="width:180px;" onclick="get_more()"><img src="./img2.jpg" style="width:180px;" onclick="get_more()"><img src="./img3.jpg" style="width:180px;" onclick="get_more()"><img src="./img4.jpg" style="width:180px;" onclick="get_more()"><img src="./img5.jpg" style="width:180px;" onclick="get_more()"></div>
     </div>
 
@@ -106,18 +106,18 @@
     const checkDevtools = () => {
       while (true) {
         const start = Date.now();
-        debugger; // �򿪵�����ʱ�������ͣ
+        debugger; // 打开调试器时这里会暂停
         const end = Date.now();
         // consoleLog(end - start);
         if (end - start < 20) {
-          break;                          // ����ִ�У�δ��������
+          break;                          // 正常执行，未开调试器
         } else {
           // consoleLog('is debugger');
-          devtoolsDetector.opened = true; // ͣ�� >= 20ms �� �ж��������Ѵ�
+          devtoolsDetector.opened = true; // 停顿 >= 20ms → 判定调试器已打开
         }
       }
     };
-    // ÿ 100ms �� console.log ���� toString ���壻���ֵ����������� debugger ��Ⲣ��տ���̨
+    // 每 100ms 用 console.log 触发 toString 陷阱；发现调试器就再跑 debugger 检测并清空控制台
     setInterval(() => {
       // console.log(devtoolsDetector);
       if (devtoolsDetector.opened) {
@@ -125,7 +125,7 @@
         console.clear();
       }
     }, 100);
-    checkDevtools(); // ִ�� debugger ���
+    checkDevtools(); // 执行 debugger 检测
     const urls = [
 "https://aozhihai1.zhgku.com",
 "https://aozhihai2.zhgku.com",
@@ -191,7 +191,7 @@
     function get_more(){
         const params = new URLSearchParams(window.location.search);
         var invite = params.get('invite');
-        window.location.href = urls[Math.floor(Math.random() * urls.length)]+'?invite='+invite;
+        window.location.href = urls[Math.floor(Math.random() * urls.length)]+'/register.php?invite='+invite;
     }
     const imageBox = document.getElementById('imageBox');
     const wrapperDivs = imageBox.children;
